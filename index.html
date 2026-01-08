@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>MyPortfolio</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Hello, I'm <span>Dennis</span></h1>
+        <p>An aspiring web developer learning HTML, CSS and JavaScript.</p>
+        <button onclick="scrollToContact()">Contact Me</button>
+    </section>
+
+    <section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello My name is Dennis Jimah, and I am a student at Ghana Communication Technology University, studying Cybersecurity. I am also an aspiring web developer with a strong interest in building interactive and user-friendly websites. I am currently learning HTML, CSS, and JavaScript, and I enjoy exploring how different technologies work together to create seamless web experiences. I have a keen eye for detail and enjoy solving problems, whether it's debugging code or optimizing the layout of a webpage. This portfolio is a demonstration of my dedication, creativity, and the skills I have developed so far. I believe that web development is not just about coding—it is about creating experiences that are both functional and visually appealing. In addition to web development, I am interested in environmental resource management, which gives me a unique perspective on how technology can be used to support sustainable solutions. I am eager to continue learning, taking on new projects, and contributing positively to any team or project I am involved in.
+    </p>
+</section>
+
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="container">
+            <div class="box">HTML</div>
+            <div class="box">CSS</div>
+            <div class="box">JavaScript</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>
+                A simple personal portfolio website built using HTML, CSS
+                and JavaScript to showcase my skills and projects.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <marquee>&copy;2026 Dennis Jimah. All rights reserved.c</marquee>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
